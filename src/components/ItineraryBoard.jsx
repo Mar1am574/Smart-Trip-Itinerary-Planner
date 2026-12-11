@@ -72,7 +72,7 @@ export default function ItineraryBoard({ query, selectedTags }) {
           <p className="text-sm muted">Drag cards between days to change your schedule.</p>
         </div>
         <button className="btn btn-primary" onClick={() => setModal({ dayId: visibleDays[0]?.id })}>
-          + Quick add
+          Quick add
         </button>
       </div>
 
