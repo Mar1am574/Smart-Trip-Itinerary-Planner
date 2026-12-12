@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #e5e7eb; background: #0b1220; font-synthesis: none; }
+* { box-sizing: border-box; } body { margin: 0; min-width: 320px; min-height: 100vh; } button, input, textarea, select { font: inherit; } button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 2px solid #60a5fa; outline-offset: 2px; }
+.panel { background: #111c2e; border: 1px solid #26364d; border-radius: 14px; } .muted { color: #94a3b8; } .field { width:100%; border:1px solid #334155; background:#0b1424; color:#e5e7eb; border-radius:8px; padding:9px 11px; } .btn { border-radius:8px; padding:8px 12px; font-weight:600; transition:background .15s; } .btn-primary { background:#2563eb; color:white; } .btn-primary:hover { background:#1d4ed8; } .btn-secondary { background:#26364d; color:#e5e7eb; } .btn-danger { background:#7f1d1d; color:#fee2e2; } .chip { border:1px solid #334155; border-radius:999px; padding:4px 10px; font-size:12px; } .drop-active { outline:2px dashed #60a5fa; outline-offset:3px; }
+.light { color:#172033; background:#f1f5f9; } .light .panel { background:white; border-color:#dbe3ef; } .light .field { background:#fff; color:#172033; border-color:#cbd5e1; } .light .btn-secondary { background:#e2e8f0; color:#172033; } .light .muted { color:#64748b; }
