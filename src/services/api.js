@@ -1,0 +1,16 @@
+export async function saveMutation(mutation) {
+  const response = await fetch('/api/trip/mutations', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(mutation)
+  });
+
+  if (!response.ok) {
+    const error = new Error(`Sync failed (${response.status})`);
+    error.status = response.status;
+    error.serverVersion = await response.json().catch(() => null);
+    throw error;
+  }
+
+  return response.json();
+}
